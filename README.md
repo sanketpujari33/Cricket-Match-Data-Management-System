@@ -33,7 +33,7 @@ League
 ### Entity Descriptions
 
 | Entity               | Description                                                                           | Key Relationships                                                       |
-| -------------------- | ------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- | --- |
+| -------------------- | ------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
 | **Countries**        | Every Team, Player, Coach, Referee, Arena belongs to a Country                        | Teams, Players, Leagues, Arenas, Matches, Referees, Coaches             |
 | **Classes**          | Optional classification like divisions/levels (First Class, International, Club, U19) | Matches, Leagues                                                        |
 | **Leagues**          | Recurring competitions (IPL, The Hundred)                                             | Seasons, Tournaments, Matches                                           |
@@ -42,13 +42,12 @@ League
 | **Cup Bracket**      | Knockout stage visualization                                                          | Matches, Standings, Results                                             |
 | **Standings**        | Team performance table (Wins, Losses, Points, NRR)                                    | Matches, Teams, Seasons                                                 |
 | **Teams**            | Central entity in every Match                                                         | Players, Matches, Standings, Seasons, News                              |
-| **Matches**          | Core entity connecting all others                                                     | Format(T20, T10, etc.) Teams, Season, Tournament, Arena, Referees, etc. |     |
+| **Matches**          | Core entity connecting all others                                                     | Format(T20, T10, etc.) Teams, Season, Tournament, Arena, Referees, etc. |
 | **TV Channels**      | Broadcasts Matches                                                                    | Matches                                                                 |
 | **Coaches**          | Assigned to Team                                                                      | Team, Country, visible in Match/Lineup                                  |
 | **Referees/Umpires** | Assigned to Matches                                                                   | Country, Matches                                                        |
 | **Arenas/Venues**    | Physical location of Matches                                                          | Country, Match, Weather, Pitch Condition                                |
 | **News**             | Articles about Matches, Players, Teams                                                | Match, Team, Player, Tournament                                         |
-| **Media**            | Images, videos, highlights                                                            | Matches, Players, Teams, News                                           |
 
 ---
 
