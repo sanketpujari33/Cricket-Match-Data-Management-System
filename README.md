@@ -688,23 +688,22 @@ League
           { matchId: "MATCH_999", runs: 20, balls: 15, wickets: 0 }
         ],
         trending: "up", // "up", "down", "stable"
-        confidence: 8.2
-      }],
-      OneOnOne10Matches: [{
+        confidence: 8.2,
+      OneOnOne10Matches: [
           { matchId: "MATCH_995", runs: 15, balls: 12, wickets:0 },
           { matchId: "MATCH_996", runs: 8, balls: 8, wickets: 0 },
           { matchId: "MATCH_997", runs: 12, balls: 10, wickets:0 },
           { matchId: "MATCH_998", runs: 6, balls: 6, wickets: 0 },
           { matchId: "MATCH_999", runs: 20, balls: 15, wickets: 0 }
-           { matchId: "MATCH_995", runs: 15, balls: 12, wickets: 0 },
+          { matchId: "MATCH_995", runs: 15, balls: 12, wickets: 0 },
           { matchId: "MATCH_996", runs: 8, balls: 8, wickets: 0 },
           { matchId: "MATCH_997", runs: 12, balls: 10, wickets: 0 },
           { matchId: "MATCH_998", runs: 6, balls: 6, wickets: 0 },
-          { matchId: "MATCH_999", runs: 20, balls: 15, wickets: 0 }
-          trending: "up", // "up", "down", "stable"
-        confidence: 8.2,}
-      ]
-}
+          { matchId: "MATCH_999", runs: 20, balls: 15, wickets: 0 },
+          ]
+        trending: "up", // "up", "down", "stable"
+        confidence: 8.2,    
+  }
       injuries: [],
       availability: "available" // "available", "injured", "suspended", "unavailable"
     },
