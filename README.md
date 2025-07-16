@@ -58,6 +58,396 @@ League
 ## 🏗️ Data Structure
 
 ### Primary Collections
+### basic
+```javascript
+{
+  "matches": [
+    {
+      "matchId": "MATCH_001",
+      "title": "T20 England Women vs India Women",
+      "shortTitle": "EN-W vs IN-W",
+      "matchType": "T20",
+      "series": "Women's T20 Series",
+      "status": "upcoming", // "live", "completed", "cancelled"
+      "startDateTime": "2025-07-16T14:30:00Z",
+      "endDateTime": "2025-07-16T18:00:00Z",
+      "venue": {
+        "name": "The County Ground",
+        "city": "Worcester",
+        "country": "England",
+        "address": "New Road, Worcester (New Road, England)"
+      },
+      "weather": {
+        "condition": "Cloudy",
+        "temperature": "22°C",
+        "humidity": "65%",
+        "windSpeed": "15 km/h"
+      },
+      "pitch": {
+        "condition": "Batting",
+        "goodFor": "Spinners"
+      },
+      "teams": [
+        {
+          "teamId": "TEAM_EN_W",
+          "name": "England Women",
+          "shortName": "EN-W",
+          "code": "EN-W",
+          "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "country": "England",
+          "color": "#FF0000",
+          "isHome": true
+        },
+        {
+          "teamId": "TEAM_IN_W",
+          "name": "India Women",
+          "shortName": "IN-W",
+          "code": "IN-W",
+          "flag": "🇮🇳",
+          "country": "India",
+          "color": "#FF8C00",
+          "isHome": false
+        }
+      ],
+      "recentPerformances": {
+        "TEAM_EN_W": {
+          "last5Matches": ["W", "L", "W", "L", "W"],
+          "winsLast10": 6,
+          "lossesLast10": 4
+        },
+        "TEAM_IN_W": {
+          "last5Matches": ["L", "W", "L", "W", "L"],
+          "winsLast10": 4,
+          "lossesLast10": 6
+        }
+      },
+      "venueStats": {
+        "totalMatches": 25,
+        "team1Wins": 15,
+        "team2Wins": 10,
+        "avgFirstInningsScore": 231,
+        "avgSecondInningsScore": 180,
+        "highestScore": 240,
+        "avgMatchWon": {
+          "firstBatting": 38,
+          "secondBatting": 47,
+          "firstBattingPercentage": 44,
+          "secondBattingPercentage": 56
+        }
+      },
+      "toss": {
+        "winner": null,
+        "decision": null // "bat", "bowl"
+      },
+      "result": {
+        "winner": null,
+        "margin": null,
+        "resultText": null
+      }
+    }
+  ],
+  "teams": [
+    {
+      "teamId": "TEAM_EN_W",
+      "name": "England Women",
+      "shortName": "EN-W",
+      "code": "EN-W",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "country": "England",
+      "color": "#FF0000",
+      "squad": [
+        {
+          "playerId": "PLAYER_001",
+          "name": "S Smale",
+          "role": "WK",
+          "battingStyle": "Right-handed",
+          "bowlingStyle": "Right-arm medium",
+          "isPlaying11": true,
+          "isCaptain": false,
+          "isWicketKeeper": true,
+          "points": 143,
+          "selectionPercentage": 89.58,
+          "credits": 9.5,
+          "averagePoints": 8.2,
+          "recentForm": [15, 8, 12, 6, 20],
+          "stats": {
+            "matches": 45,
+            "runs": 1250,
+            "average": 32.5,
+            "strikeRate": 125.6,
+            "wickets": 0,
+            "economyRate": 0,
+            "catches": 25,
+            "stumpings": 8
+          }
+        },
+        {
+          "playerId": "PLAYER_002",
+          "name": "B Heath",
+          "role": "WK",
+          "battingStyle": "Left-handed",
+          "bowlingStyle": "Right-arm off-spin",
+          "isPlaying11": true,
+          "isCaptain": false,
+          "isWicketKeeper": true,
+          "points": 89,
+          "selectionPercentage": 23.9,
+          "credits": 8.0,
+          "averagePoints": 6.8,
+          "recentForm": [12, 4, 8, 15, 6],
+          "stats": {
+            "matches": 32,
+            "runs": 890,
+            "average": 28.7,
+            "strikeRate": 118.5,
+            "wickets": 5,
+            "economyRate": 7.2,
+            "catches": 18,
+            "stumpings": 3
+          }
+        },
+        {
+          "playerId": "PLAYER_003",
+          "name": "D Perrin",
+          "role": "BAT",
+          "battingStyle": "Right-handed",
+          "bowlingStyle": "Right-arm medium",
+          "isPlaying11": true,
+          "isCaptain": false,
+          "isWicketKeeper": false,
+          "points": 46,
+          "selectionPercentage": 21.35,
+          "credits": 7.5,
+          "averagePoints": 5.2,
+          "recentForm": [8, 12, 3, 7, 11],
+          "stats": {
+            "matches": 28,
+            "runs": 756,
+            "average": 27.0,
+            "strikeRate": 115.2,
+            "wickets": 2,
+            "economyRate": 8.5,
+            "catches": 12,
+            "stumpings": 0
+          }
+        }
+      ]
+    },
+    {
+      "teamId": "TEAM_IN_W",
+      "name": "India Women",
+      "shortName": "IN-W",
+      "code": "IN-W",
+      "flag": "🇮🇳",
+      "country": "India",
+      "color": "#FF8C00",
+      "squad": [
+        {
+          "playerId": "PLAYER_101",
+          "name": "R Ghosh",
+          "role": "WK",
+          "battingStyle": "Right-handed",
+          "bowlingStyle": "Right-arm medium",
+          "isPlaying11": true,
+          "isCaptain": false,
+          "isWicketKeeper": true,
+          "points": 177,
+          "selectionPercentage": 87.59,
+          "credits": 9.0,
+          "averagePoints": 9.8,
+          "recentForm": [18, 12, 15, 8, 22],
+          "stats": {
+            "matches": 52,
+            "runs": 1456,
+            "average": 35.2,
+            "strikeRate": 128.4,
+            "wickets": 0,
+            "economyRate": 0,
+            "catches": 32,
+            "stumpings": 12
+          }
+        },
+        {
+          "playerId": "PLAYER_102",
+          "name": "S Mandhana",
+          "role": "BAT",
+          "battingStyle": "Left-handed",
+          "bowlingStyle": "Right-arm medium",
+          "isPlaying11": true,
+          "isCaptain": true,
+          "isWicketKeeper": false,
+          "points": 371,
+          "selectionPercentage": 89.24,
+          "credits": 10.5,
+          "averagePoints": 12.5,
+          "recentForm": [25, 18, 30, 12, 35],
+          "stats": {
+            "matches": 68,
+            "runs": 2456,
+            "average": 42.8,
+            "strikeRate": 135.6,
+            "wickets": 3,
+            "economyRate": 7.8,
+            "catches": 25,
+            "stumpings": 0
+          }
+        }
+      ]
+    }
+  ],
+  "contests": [
+    {
+      "contestId": "CONTEST_001",
+      "matchId": "MATCH_001",
+      "title": "Mega Contest",
+      "entryFee": 100,
+      "totalPrize": 50000,
+      "maxParticipants": 1000,
+      "currentParticipants": 756,
+      "contestType": "public",
+      "status": "open", // "closed", "live", "completed"
+      "startTime": "2025-07-16T14:00:00Z",
+      "endTime": "2025-07-16T14:30:00Z",
+      "winnerCount": 250,
+      "prizeDistribution": [
+        {
+          "rank": 1,
+          "prize": 10000
+        },
+        {
+          "rank": 2,
+          "prize": 5000
+        },
+        {
+          "rankRange": "3-10",
+          "prize": 1000
+        }
+      ],
+      "rules": {
+        "bestPerformersCount": 7,
+        "badPerformersCount": 4,
+        "shockPenalty": -10,
+        "correctPredictionBonus": 50,
+        "maxTeamFromSingleSide": 7
+      }
+    }
+  ],
+  "userTeams": [
+    {
+      "userTeamId": "USER_TEAM_001",
+      "userId": "USER_001",
+      "contestId": "CONTEST_001",
+      "matchId": "MATCH_001",
+      "teamName": "My Dream Team",
+      "predictedWinner": "TEAM_EN_W",
+      "bestPerformers": [
+        "PLAYER_001",
+        "PLAYER_002",
+        "PLAYER_003",
+        "PLAYER_004",
+        "PLAYER_005",
+        "PLAYER_006",
+        "PLAYER_007"
+      ],
+      "badPerformers": ["PLAYER_101", "PLAYER_102", "PLAYER_103", "PLAYER_104"],
+      "totalCredits": 100,
+      "substitutes": ["PLAYER_008", "PLAYER_109"],
+      "createdAt": "2025-07-16T12:00:00Z",
+      "lastUpdated": "2025-07-16T13:30:00Z"
+    }
+  ],
+  "scoring": {
+    "cricket": {
+      "batting": {
+        "run": 1,
+        "four": 1,
+        "six": 2,
+        "fifty": 8,
+        "hundred": 16,
+        "duck": -2,
+        "strikeRateBonus": {
+          "above150": 6,
+          "130to150": 4,
+          "120to130": 2
+        }
+      },
+      "bowling": {
+        "wicket": 25,
+        "maiden": 12,
+        "threeWickets": 8,
+        "fourWickets": 16,
+        "fiveWickets": 32,
+        "economyRateBonus": {
+          "below5": 6,
+          "5to7": 4,
+          "7to9": 2
+        }
+      },
+      "fielding": {
+        "catch": 8,
+        "stumping": 12,
+        "runOut": 12,
+        "directHit": 16
+      },
+      "shock": {
+        "bestPerformerFail": -10,
+        "badPerformerSuccess": -15,
+        "wrongWinnerPrediction": -25
+      }
+    }
+  },
+  "leaderboard": [
+    {
+      "rank": 1,
+      "userId": "USER_001",
+      "userTeamId": "USER_TEAM_001",
+      "teamName": "My Dream Team",
+      "totalPoints": 456,
+      "shockPenalties": -20,
+      "netPoints": 436,
+      "correctPrediction": true,
+      "bestPerformersPoints": 280,
+      "badPerformersPoints": 45,
+      "shockDetails": [
+        {
+          "playerId": "PLAYER_101",
+          "playerName": "R Ghosh",
+          "type": "badPerformerSuccess",
+          "points": -15,
+          "reason": "Selected as bad performer but scored 45 runs"
+        }
+      ]
+    }
+  ],
+  "statistics": {
+    "matchStats": {
+      "totalRuns": 342,
+      "totalWickets": 14,
+      "totalFours": 28,
+      "totalSixes": 12,
+      "highestScore": 85,
+      "bestBowlingFigures": "3/24"
+    },
+    "teamStats": {
+      "TEAM_EN_W": {
+        "totalRuns": 165,
+        "wickets": 7,
+        "overs": 20,
+        "runRate": 8.25,
+        "boundaries": 18
+      },
+      "TEAM_IN_W": {
+        "totalRuns": 177,
+        "wickets": 7,
+        "overs": 19.2,
+        "runRate": 9.15,
+        "boundaries": 22
+      }
+    }
+  }
+}
+
+```
 
 #### 1. Matches Collection
 
