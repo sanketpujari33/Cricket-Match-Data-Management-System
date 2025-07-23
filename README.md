@@ -42,7 +42,7 @@ League
 | **Cup Bracket**      | Knockout stage visualization                                                          | Matches, Standings, Results                                             |
 | **Standings**        | Team performance table (Wins, Losses, Points, NRR)                                    | Matches, Teams, Seasons                                                 |
 | **Teams**            | Central entity in every Match                                                         | Players, Matches, Standings, Seasons, News                              |
-| **Matches**          | Core entity connecting all others                                                     | Format(T20, T10, etc.) Teams, Season, Tournament, Arena, Referees, etc. |
+| **Matches**          | Core entity connecting all others                                                     | Format(T20, T10, etc.) Lineup Teams, Season, Tournament, Arena, Referees, etc. |
 | **Coaches**          | Assigned to Team                                                                      | Team, Country, visible in Match/Lineup                                  |
 | **Referees/Umpires** | Assigned to Matches                                                                   | Country, Matches                                                        |
 | **Arenas/Venues**    | Physical location of Matches                                                          | Country, Match, Weather, Pitch Condition                                |
